@@ -2,6 +2,10 @@
 
 **직접 공격해보며 방어 방법을 비교하는 SQL 인젝션 교육용 프로젝트**
 
+| 분류 | 상태 | 스택 | 바로 보기 |
+| --- | --- | --- | --- |
+| 웹 보안 · 실습 랩 | 완료 | Python · Flask · JSP · MySQL | — |
+
 Python Flask와 JSP로 만든 실습 용 프로젝트입니다. 취약한 코드와 안전한 코드(PreparedStatement)를 비교하며 인증 우회, UNION, Blind SQLi 등 다양한 공격 기법을 직접 체험해 볼 수 있어요.
 
 ## ✨ 특징
@@ -80,3 +84,10 @@ sqli-lab/
 ## 📋 라이센스
 
 MIT License
+
+---
+
+**관련 저장소** · [webhacking-bible-lab](https://github.com/JimProKing/webhacking-bible-lab) · [VulnBoard](https://github.com/JimProKing/VulnBoard) · [api-hacking-notes](https://github.com/JimProKing/api-hacking-notes) · [Unprotected-Admin-Functionality-simple](https://github.com/JimProKing/Unprotected-Admin-Functionality-simple) · [File-Path-Traversal-simple](https://github.com/JimProKing/File-Path-Traversal-simple) · [dreamhack](https://github.com/JimProKing/dreamhack)
+
+<sub>[JimProKing](https://github.com/JimProKing) · 이영찬 — 전체 저장소는 프로필의 프로젝트 지도에서 분야별로 볼 수 있습니다.</sub>
+<!-- jpk-footer -->
