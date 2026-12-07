@@ -1,4 +1,4 @@
-# SQL Injection 실습 랩
+# SQL Injection 실습 랩 · 뚫리는 코드와 막는 코드를 나란히
 
 **직접 공격해보며 방어 방법을 비교하는 SQL 인젝션 교육용 프로젝트**
 
@@ -8,7 +8,7 @@
 
 Python Flask와 JSP로 만든 실습 용 프로젝트입니다. 취약한 코드와 안전한 코드(PreparedStatement)를 비교하며 인증 우회, UNION, Blind SQLi 등 다양한 공격 기법을 직접 체험해 볼 수 있어요.
 
-## ✨ 특징
+## ✨ 이 랩에 들어 있는 것
 
 - **Python Flask + SQLite** 취약 앱 + 안전 버전 비교
 - **JSP 예제** 포함 (Tomcat + MySQL)
@@ -69,7 +69,7 @@ sqli-lab/
     └── secure-*.jsp              # PreparedStatement 적용 버전
 ```
 
-## 🎯 배울 수 있는 것
+## 🎯 끝까지 하면 손에 남는 것
 
 - Classic 인증 우회 (`admin' -- `)
 - UNION-based 데이터 추출
